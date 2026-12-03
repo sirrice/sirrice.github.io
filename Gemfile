@@ -10,6 +10,8 @@ ruby RUBY_VERSION
 # This will help ensure the proper Jekyll version is running.
 # Happy Jekylling!
 gem "jekyll"
+gem "base64" # Required by safe_yaml on Ruby 3.4.
+gem "bigdecimal" # Required by Liquid on Ruby 3.4.
 
 # This is the default theme for new Jekyll sites. You may change this to anything you like.
 gem "minima"
